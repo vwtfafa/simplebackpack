@@ -1,5 +1,15 @@
 # SimpleBackpack
 
+<!-- social:start -->
+<p align="center">
+  <a href="https://x.com/vwtfafa"><img alt="Follow on X" src="https://img.shields.io/badge/X-@vwtfafa-000000?logo=x&logoColor=white"></a>
+  <a href="https://bsky.app/profile/vwtfafa.bsky.social"><img alt="Follow on Bluesky" src="https://img.shields.io/badge/Bluesky-@vwtfafa-0285FF?logo=bluesky&logoColor=white"></a>
+  <a href="https://mastodon.gamedev.place/@vwtfafa"><img alt="Follow on Mastodon" src="https://img.shields.io/badge/Mastodon-@vwtfafa-6364FF?logo=mastodon&logoColor=white"></a>
+  <a href="https://modrinth.com/user/vwtfafa"><img alt="Modrinth" src="https://img.shields.io/badge/Modrinth-vwtfafa-00AF5C?logo=modrinth&logoColor=white"></a>
+  <a href="https://vwtfafa.github.io"><img alt="Website" src="https://img.shields.io/badge/Website-vwtfafa.github.io-2EA44F?logo=googlechrome&logoColor=white"></a>
+</p>
+<!-- social:end -->
+
 A persistent, configurable backpack plugin for Minecraft Paper.
 
 ## Features
@@ -156,11 +166,11 @@ Edit `.github/release-config.yml` to configure release types per branch:
 branches:
   master:
     type: stable
-    paper: "26.3"
+    paper: "26.4.1"
     java: "25"
   beta:
     type: beta
-    paper: "26.3"
+    paper: "26.4.1"
     java: "25"
 ```
 
@@ -168,13 +178,13 @@ branches:
 
 | Platform | Version | Support |
 | -------- | ------- | ------- |
-| **Paper** | 26.3+ | ✅ Supported |
-| **Purpur** | 26.3+ | ⚠️ Expected to work, not separately tested |
+| **Paper** | 26.4.1+ | ✅ Supported |
+| **Purpur** | 26.4.1+ | ⚠️ Expected to work, not separately tested |
 
 ## Requirements
 
 - Java 25
-- Paper 26.3+
+- Paper 26.4.1+
 - GitHub access (for update checker)
 
 ## Author

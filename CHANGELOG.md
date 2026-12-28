@@ -1,5 +1,14 @@
 # Changelog
 
+## 7.3.2 - 2026-12-28
+
+### Changed
+- Updated Paper API to `26.4.1.build.93-beta` (compile and test dependency; only BETA builds available for 26.4.1 so far).
+- Bumped `plugin.yml` `api-version` and `runServer` `minecraftVersion` to `26.4.1`.
+- Updated run-paper to `3.2.0`, Checkstyle to `14.6.0`, and Gradle wrapper to `9.9.4`.
+- Updated release configuration and compatibility documentation to Paper `26.4.1+`.
+- Bumped plugin version to 7.3.2.
+
 ## 7.3.1 - 2026-11-27
 
 ### Added
